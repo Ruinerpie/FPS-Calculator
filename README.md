@@ -1,1 +1,1 @@
-# App Links: https://ruinerpie.github.io/FPS-Calculator/
+# App Links: [Site](https://ruinerpie.github.io/FPS-Calculator/)
