@@ -12,7 +12,7 @@ body {
     width: 100%;
     max-width: 1560px;
     display: grid;
-    grid-template-columns: 160px minmax(0, 1fr) 160px;
+    grid-template-columns: 180px minmax(0, 1fr) 180px;
     gap: var(--space-xl);
     align-items: stretch;
 }
